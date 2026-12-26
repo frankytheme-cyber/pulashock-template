@@ -9,3 +9,15 @@
 !/wp-content/themes/
 !/wp-content/themes/themeshock/
 !/wp-content/themes/themeshock/**
+
+# Project-local agent skills
+!/.agents/
+!/.agents/**
+
+!/wp-content/themes/pulashock-edizione/
+!/wp-content/themes/pulashock-edizione/**
+!/PRODUCT.md
+!/DESIGN.md
+!/.impeccable/
+/.impeccable/*
+!/.impeccable/design.json

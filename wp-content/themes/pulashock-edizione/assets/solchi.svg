@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660">
+<defs>
+<radialGradient id="groove" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="6" spreadMethod="repeat"><stop stop-color="#161615"/><stop offset=".72" stop-color="#232323"/><stop offset="1" stop-color="#101010"/></radialGradient>
+<linearGradient id="light" x1="20%" y1="0%" x2="80%" y2="100%"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".43" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".17"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<path id="arc" d="M-112 0a112 112 0 1 1 224 0"/>
+</defs>
+<path fill="#ed3934" d="M0 0h900v660H0z"/>
+<g transform="translate(378 300) rotate(-23)">
+<circle r="485" fill="#111"/>
+<circle r="471" fill="url(#groove)"/>
+<g stroke="#0c0c0c" fill="none" stroke-width="8"><circle r="410"/><circle r="340"/><circle r="265"/><circle r="190"/></g>
+<circle r="478" fill="url(#light)"/>
+<circle r="158" fill="#f3e7d0"/>
+<circle r="148" fill="none" stroke="#191919" stroke-width="2"/>
+<path d="M-149 0a149 149 0 0 0 298 0" fill="#e83930"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#161615"><text y="-39" font-size="41" font-weight="900" letter-spacing="-2">PULASHOCK</text><text x="-91" y="-10" font-size="14">STEREO</text><text x="91" y="-10" font-size="14">33⅓ RPM</text><text y="75" font-weight="bold" font-size="48">A</text><text y="106" letter-spacing="4" font-size="13">HI-FI</text></g>
+<circle r="10" fill="#191919"/>
+</g></svg>

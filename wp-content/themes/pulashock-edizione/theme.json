@@ -1,0 +1,271 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"defaultColors": true,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": true,
+			"customGradient": true,
+			"palette": [
+				{
+					"slug": "background",
+					"color": "#ffffff",
+					"name": "Sfondo"
+				},
+				{
+					"slug": "surface",
+					"color": "#f6f6f8",
+					"name": "Superficie"
+				},
+				{
+					"slug": "card",
+					"color": "#ffffff",
+					"name": "Card"
+				},
+				{
+					"slug": "accent-primary",
+					"color": "#c21f2c",
+					"name": "Accento Primario"
+				},
+				{
+					"slug": "accent-secondary",
+					"color": "#111111",
+					"name": "Accento Secondario"
+				},
+				{
+					"slug": "text",
+					"color": "#19191c",
+					"name": "Testo"
+				},
+				{
+					"slug": "text-muted",
+					"color": "#555555",
+					"name": "Testo Attenuato"
+				},
+				{
+					"slug": "text-light",
+					"color": "#ffffff",
+					"name": "Testo Chiaro"
+				},
+				{
+					"slug": "border",
+					"color": "#e5e5e5",
+					"name": "Bordo"
+				}
+			],
+			"gradients": [
+				{
+					"slug": "hero-overlay",
+					"gradient": "linear-gradient(180deg, rgba(8,8,8,0) 0%, rgba(8,8,8,0.85) 100%)",
+					"name": "Hero Overlay"
+				},
+				{
+					"slug": "accent-glow",
+					"gradient": "linear-gradient(135deg, #c21f2c 0%, #111111 100%)",
+					"name": "Accent Glow"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "710px",
+			"wideSize": "1200px"
+		},
+		"spacing": {
+			"units": [
+				"px",
+				"%",
+				"em",
+				"rem",
+				"vw",
+				"vh"
+			],
+			"spacingSizes": [
+				{
+					"size": "0.5rem",
+					"slug": "10",
+					"name": "1"
+				},
+				{
+					"size": "1rem",
+					"slug": "20",
+					"name": "2"
+				},
+				{
+					"size": "1.5rem",
+					"slug": "30",
+					"name": "3"
+				},
+				{
+					"size": "2rem",
+					"slug": "40",
+					"name": "4"
+				},
+				{
+					"size": "3rem",
+					"slug": "50",
+					"name": "5"
+				},
+				{
+					"size": "5rem",
+					"slug": "60",
+					"name": "6"
+				},
+				{
+					"size": "8rem",
+					"slug": "70",
+					"name": "7"
+				},
+				{
+					"size": "11rem",
+					"slug": "80",
+					"name": "8"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"fontFamily": "Manrope, Arial, sans-serif",
+					"name": "Bebas Neue",
+					"slug": "bebas-neue"
+				},
+				{
+					"fontFamily": "Manrope, Arial, sans-serif",
+					"name": "Barlow Condensed",
+					"slug": "barlow-condensed"
+				},
+				{
+					"fontFamily": "Manrope, Arial, sans-serif",
+					"name": "DM Sans",
+					"slug": "dm-sans"
+				},
+				{
+					"name": "Manrope",
+					"slug": "manrope",
+					"fontFamily": "Manrope, Arial, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Manrope",
+							"fontWeight": "200 800",
+							"fontStyle": "normal",
+							"src": [
+								"file:./assets/manrope.woff2"
+							]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"size": "clamp(0.75rem, 0.75rem + 0.25vw, 0.875rem)",
+					"name": "Piccolo",
+					"fluid": {
+						"min": "0.75rem",
+						"max": "0.875rem"
+					}
+				},
+				{
+					"slug": "medium",
+					"size": "clamp(1rem, 1rem + 0.25vw, 1.125rem)",
+					"name": "Medio",
+					"fluid": {
+						"min": "1rem",
+						"max": "1.125rem"
+					}
+				},
+				{
+					"slug": "large",
+					"size": "clamp(1.25rem, 1.25rem + 0.5vw, 1.5rem)",
+					"name": "Grande",
+					"fluid": {
+						"min": "1.25rem",
+						"max": "1.5rem"
+					}
+				},
+				{
+					"slug": "x-large",
+					"size": "clamp(1.75rem, 1.75rem + 1vw, 2.5rem)",
+					"name": "Extra Grande",
+					"fluid": {
+						"min": "1.75rem",
+						"max": "2.5rem"
+					}
+				},
+				{
+					"slug": "xx-large",
+					"size": "clamp(2.5rem, 2.5rem + 3vw, 5rem)",
+					"name": "XX Grande",
+					"fluid": {
+						"min": "2.5rem",
+						"max": "5rem"
+					}
+				}
+			]
+		},
+		"blocks": {
+			"core/navigation": {
+				"typography": {
+					"fontSizes": true
+				}
+			}
+		}
+	},
+	"styles": {
+		"color": {
+			"text": "#19191c",
+			"background": "#fff"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|manrope",
+			"lineHeight": "1.55"
+		},
+		"spacing": {
+			"blockGap": "1.25rem"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "800",
+					"lineHeight": "1.12",
+					"letterSpacing": "-0.032em"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "#c21f2c",
+					"text": "#fff"
+				},
+				"border": {
+					"radius": "0px"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Intestazione",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Piè di pagina",
+			"area": "footer"
+		}
+	],
+	"customTemplates": [
+		{
+			"name": "page-no-title",
+			"title": "Pagina senza titolo",
+			"postTypes": [
+				"page"
+			]
+		}
+	]
+}

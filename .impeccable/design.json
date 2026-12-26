@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T09:34:13.735Z",
+  "title": "Design System: Pulashock Edizione",
+  "extensions": {
+    "colorMeta": {
+      "red": {
+        "role": "primary",
+        "displayName": "Rosso Pulashock",
+        "canonical": "#c21f2c",
+        "tonalRamp": [
+          "oklch(15% 0.0475 26)",
+          "oklch(26% 0.095 26)",
+          "oklch(38% 0.14250000000000002 26)",
+          "oklch(49% 0.19 26)",
+          "oklch(61% 0.1805 26)",
+          "oklch(72% 0.13299999999999998 26)",
+          "oklch(84% 0.07600000000000001 26)",
+          "oklch(95% 0.028499999999999998 26)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Inchiostro",
+        "canonical": "#19191c",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Grigio caldo",
+        "canonical": "#595960",
+        "tonalRamp": [
+          "oklch(15% 0.001 85)",
+          "oklch(26% 0.002 85)",
+          "oklch(38% 0.003 85)",
+          "oklch(49% 0.004 85)",
+          "oklch(61% 0.0038 85)",
+          "oklch(72% 0.0028 85)",
+          "oklch(84% 0.0016 85)",
+          "oklch(95% 0.0006 85)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Filetto",
+        "canonical": "#dadade",
+        "tonalRamp": [
+          "oklch(15% 0.0015 95)",
+          "oklch(26% 0.003 95)",
+          "oklch(38% 0.0045000000000000005 95)",
+          "oklch(49% 0.006 95)",
+          "oklch(61% 0.0057 95)",
+          "oklch(72% 0.0042 95)",
+          "oklch(84% 0.0024000000000000002 95)",
+          "oklch(95% 0.0009 95)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Carta bianca",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Avorio",
+        "canonical": "#f6f6f8",
+        "tonalRamp": [
+          "oklch(15% 0.00125 90)",
+          "oklch(26% 0.0025 90)",
+          "oklch(38% 0.00375 90)",
+          "oklch(49% 0.005 90)",
+          "oklch(61% 0.00475 90)",
+          "oklch(72% 0.0034999999999999996 90)",
+          "oklch(84% 0.002 90)",
+          "oklch(95% 0.00075 90)"
+        ]
+      }
+    },
+    "breakpoints": [
+      {
+        "name": "menu",
+        "value": "980px"
+      },
+      {
+        "name": "colonna",
+        "value": "760px"
+      },
+      {
+        "name": "archivio",
+        "value": "600px"
+      },
+      {
+        "name": "ricerca",
+        "value": "540px"
+      }
+    ],
+    "motion": [
+      {
+        "name": "lettura",
+        "value": "transform .22s ease-out",
+        "purpose": "La freccia avanza di 5px al passaggio o al focus se il lettore consente le animazioni."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Cerca",
+      "kind": "button",
+      "refersTo": "search-button",
+      "description": "Invia la ricerca.",
+      "html": "<button class=\"ds-search-button\" aria-label=\"Cerca\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"8\" cy=\"8\" r=\"6\"/><path d=\"M13 13L18 18\"/></svg></button>",
+      "css": ".ds-search-button{padding:8px 12px;background:var(--pls-ink,#19191c);color:white;border:0;border-radius:0} .ds-search-button svg{display:block} .ds-search-button:hover{background:var(--pls-red,#c21f2c)} .ds-search-button:focus-visible,.ds-search-button a:focus-visible{outline:3px solid var(--pls-red,#c21f2c);outline-offset:4px}"
+    },
+    {
+      "name": "Ricerca",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Ricerca nel sito.",
+      "html": "<input class=\"ds-search-input\" type=\"search\" aria-label=\"Cerca\" placeholder=\"Cerca\">",
+      "css": ".ds-search-input{font:1rem Manrope,Arial,sans-serif;background:white;color:var(--pls-ink,#19191c);border:1px solid #999;padding:10px 12px} .ds-search-input:focus-visible,.ds-search-input a:focus-visible{outline:3px solid var(--pls-red,#c21f2c);outline-offset:4px}"
+    },
+    {
+      "name": "Argomenti",
+      "kind": "nav",
+      "refersTo": "topics",
+      "description": "Accesso agli archivi.",
+      "html": "<nav class=\"ds-topics\"><a href=\"#\" aria-current=\"page\">Recensioni</a><a href=\"#\">Musica</a></nav>",
+      "css": ".ds-topics{display:flex;gap:2rem;color:var(--pls-ink,#19191c);border-top:2px solid;border-bottom:1px solid var(--pls-rule,#dadade);font:800 .95rem/1.55 Manrope,Arial,sans-serif} .ds-topics a{padding:12px 0;color:inherit;text-decoration:none} .ds-topics a:hover,.ds-topics a[aria-current]{color:var(--pls-red,#c21f2c);text-decoration:underline} .ds-topics:focus-visible,.ds-topics a:focus-visible{outline:3px solid var(--pls-red,#c21f2c);outline-offset:4px}"
+    },
+    {
+      "name": "Anteprima",
+      "kind": "card",
+      "refersTo": "story",
+      "description": "Titolo e data in elenco.",
+      "html": "<article class=\"ds-story\"><a href=\"#\">Recensione di un amplificatore</a><time>20 dicembre 2026</time></article>",
+      "css": ".ds-story{position:relative;font-family:Manrope,Arial,sans-serif} .ds-story a{color:var(--pls-ink,#19191c);font-size:1.42rem;font-weight:800;letter-spacing:-.032em;line-height:1.2;text-decoration:none} .ds-story a:after{content:\"\";position:absolute;inset:0} .ds-story a:hover{color:var(--pls-red,#c21f2c)} .ds-story time{display:block;margin-top:12px;font-size:.875rem;font-weight:600;color:var(--pls-muted,#595960)} .ds-story:focus-visible,.ds-story a:focus-visible{outline:3px solid var(--pls-red,#c21f2c);outline-offset:4px}"
+    },
+    {
+      "name": "Riepilogo",
+      "kind": "custom",
+      "refersTo": "review",
+      "description": "Sintesi della recensione.",
+      "html": "<div class=\"ds-review\"><p>In sintesi</p>Prova di ascolto</div>",
+      "css": ".ds-review{padding:clamp(18px,3vw,32px);font:1rem/1.72 Manrope,Arial,sans-serif;background:#f6f6f8;color:var(--pls-ink,#19191c)} .ds-review p{margin:0 0 .55em;font-weight:800;font-size:1.25rem;color:var(--pls-red,#c21f2c)} .ds-review:focus-visible,.ds-review a:focus-visible{outline:3px solid var(--pls-red,#c21f2c);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La copertina di un disco",
+    "overview": "Il logo originale apre la rivista su fondo bianco. Fotografia e titolo condividono la copertina e lasciano visibile il prodotto.\n\nLa pagina alterna la densità di un indice alla lettura distesa di una recensione. Filetti orizzontali separano le rubriche.",
+    "keyCharacteristics": [
+      "Immagini a spigolo vivo",
+      "Titoli compatti e testo con grazie",
+      "Richiami rossi su bianco"
+    ],
+    "rules": [
+      {
+        "section": "typography",
+        "name": "The Reading Rule",
+        "body": "Usa Georgia per prosa ed estratti, Manrope per titoli, dati e comandi."
+      }
+    ],
+    "dos": [
+      "Do — Conserva le proporzioni del logo originale.",
+      "Do — Sottolinea i link nel testo."
+    ],
+    "donts": [
+      "Don’t — Evita ombre sulle anteprime.",
+      "Don’t — Evita di sovrapporre i titoli alle foto."
+    ]
+  }
+}
